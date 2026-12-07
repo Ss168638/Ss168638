@@ -4,7 +4,7 @@ Aerospace embedded software engineer with 7+ years of experience in **Verificati
 
 **Focus & Projects**
 
-Aerospace Embedded V&V: 7+ years verifying safety-critical embedded software and developing automated test solutions.
+**Aerospace Embedded V&V:** 7+ years verifying safety-critical embedded software and developing automated test solutions.
 
 **Test Software & Systems Engineering:** Cross-platform test applications, protocol utilities, and interactive tools—including CHIP-8 and 8051 emulators with custom GUI front-ends, along with Python (Pygame) game development projects.
 
