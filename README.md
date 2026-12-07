@@ -1,4 +1,5 @@
 **Hi**, I'm Suraj Sharma
+
 Aerospace embedded software engineer with 7+ years of experience in **Verification & Validation (V&V)** and test software development. I focus on building reliable engineering tools, solving low-level systems problems, and designing responsive cross-platform software.
 
 **Focus & Projects**
